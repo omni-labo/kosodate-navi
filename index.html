@@ -5,133 +5,169 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>子育てのお金と手続きナビ｜出産育児一時金・児童手当・育児休業給付金の申請方法と期限</title>
 <meta name="description" content="妊娠から就学前までに申請するお金と手続きを、わかりやすくまとめました。出産育児一時金、児童手当、育児休業給付金などの申請方法と期限を時系列で解説します。">
-<script src="https://cdn.tailwindcss.com"></script>
-<style>body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-[#FDF8EF] text-stone-800 antialiased">
-
-<header class="bg-white border-b border-orange-100 sticky top-0 z-40">
-<div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
-<a href="index.html" class="font-bold text-lg text-stone-800">子育てのお金と手続き<span class="text-orange-500">ナビ</span></a>
-<nav class="text-sm space-x-4">
-<a href="#articles" class="text-stone-600 hover:text-orange-600">記事一覧</a>
-<a href="privacy.html" class="text-stone-600 hover:text-orange-600">運営者情報</a>
+<body>
+<div class="progress" id="progress"></div>
+<header class="masthead">
+<div class="mast-top"><span>子育てマネー編集部が運営</span><span>KOSODATE MONEY NAVI</span></div>
+<div class="mast-rule"></div>
+<div class="mast-title">
+<a href="index.html" class="logo-big">子育てのお金と手続き<span class="accent">ナビ</span></a>
+<p class="mast-tag">妊娠から就学前までに申請するお金と手続きを、わかりやすくまとめました。出産育児一時金、児童手当、育児休業給付金などの申請方法と期限を時系列で解説します。</p>
+</div>
+<div class="mast-double"></div>
+<nav class="mast-nav">
+<a href="#articles">記事一覧</a>
+<a href="#numbers">数字で見る制度</a>
+<a href="privacy.html">運営者情報</a>
 </nav>
-</div>
 </header>
-
-<section class="max-w-4xl mx-auto px-4 pt-10 pb-6 text-center">
-<p class="inline-block bg-orange-500 text-white text-sm font-bold px-4 py-1 rounded-full">2027年版の制度に対応</p>
-<h1 class="text-3xl sm:text-4xl font-bold mt-4 leading-snug">申請しないと、もらえない。<br>子育てのお金と手続きを、全部まとめました</h1>
-<p class="text-stone-600 mt-4 leading-relaxed">出産育児一時金50万円、妊婦支援給付金、児童手当、育児休業給付金――。<br>どれも期限内に自分で申請しないと受け取れません。このサイトでは、妊娠から就学前までに必要な手続きを時系列で解説します。</p>
-</section>
-
-<main id="articles" class="max-w-4xl mx-auto px-4 pb-16">
-<h2 class="text-xl font-bold border-l-4 border-orange-500 pl-3 mb-5">記事一覧</h2>
-<div class="grid sm:grid-cols-2 gap-5">
-
-<a href="ikuji-kyufu.html" class="block bg-white rounded-2xl shadow-sm border border-orange-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-orange-600 bg-orange-50 inline-block px-2 py-1 rounded">育休のお金</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">育児休業給付金の受給条件と申請の流れ</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">もらえる条件は雇用保険と休業前の働き方が柱。勤務先を通じた申請の手順と、働く場合の注意点まで整理しました。</p>
-</a>
-
-<a href="nenkan-schedule.html" class="block bg-white rounded-2xl shadow-sm border border-orange-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-orange-600 bg-orange-50 inline-block px-2 py-1 rounded">年間の手続き</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">子育て世帯の年間手続きカレンダー｜月ごとにやること一覧</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">児童手当の支給月から保育園申込、年末調整・確定申告の準備まで。1年分の手続きを月ごとに整理しました。</p>
-</a>
-
-<a href="shussan-ichijikin.html" class="block bg-white rounded-2xl shadow-sm border border-orange-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-orange-600 bg-orange-50 inline-block px-2 py-1 rounded">出産のお金</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">出産育児一時金50万円のもらい方｜直接支払制度の使い方と申請手順</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">出産費用をまかなう50万円の給付金。ほとんどの場合は病院での手続きだけで済みます。差額が出たときの請求方法まで解説します。</p>
-</a>
-
-<a href="jido-teate.html" class="block bg-white rounded-2xl shadow-sm border border-orange-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-orange-600 bg-orange-50 inline-block px-2 py-1 rounded">毎月のお金</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">児童手当の申請方法｜所得制限撤廃・高校生まで拡大した2024年改正を解説</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">生まれたら15日以内に申請するのが鉄則。金額、支給月、第3子以降の数え方まで、現行制度をまとめました。</p>
-</a>
-
-<a href="jidou-shikyuubi.html" class="block bg-white rounded-2xl shadow-sm border border-orange-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-orange-600 bg-orange-50 inline-block px-2 py-1 rounded">毎月のお金</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">児童手当の支給日はいつ？｜支給月と振込の仕組み、初回支給のタイミング</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">偶数月に2か月分がまとめて振り込まれる児童手当。具体的な支給日が自治体ごとに違う理由や、初回支給が次の支給月になる仕組みを解説します。</p>
-</a>
-
-<a href="kouza-henkou.html" class="block bg-white rounded-2xl shadow-sm border border-orange-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-orange-600 bg-orange-50 inline-block px-2 py-1 rounded">毎月のお金</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">児童手当の口座変更と引っ越し時の手続き｜振込先の変え方と転入先での再申請</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">振込口座を変える変更届の出し方、名義のルール、市外へ引っ越したときに転入先で必要になる再申請と15日特例を解説します。</p>
-</a>
-
-<a href="junbi-list.html" class="block bg-white rounded-2xl shadow-sm border border-orange-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-orange-600 bg-orange-50 inline-block px-2 py-1 rounded">出産準備</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">出産準備リスト｜最初にそろえるもの・後でいいもの</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">ベビーカーや抱っこ紐など、出産前に買うものと産後でいいものを仕分けしました。総額の目安も紹介します。</p>
-</a>
-
-<a href="ninpu-shien.html" class="block bg-white rounded-2xl shadow-sm border border-orange-100 p-6 hover:shadow-md transition">
-      <p class="text-xs font-bold text-orange-600 bg-orange-50 inline-block px-2 py-1 rounded">妊娠のお金</p>
-      <h3 class="font-bold text-lg mt-3 leading-snug">妊婦支援給付金とは｜妊娠で5万円＋出産前に胎児の数×5万円</h3>
-      <p class="text-sm text-stone-600 mt-2 leading-relaxed">2025年4月に始まった新しい給付金。1回目は妊娠届出時に5万円、2回目は胎児の数×5万円です。申請先と期限を解説します。</p>
-    </a>
-
-    <a href="ikukyu.html" class="block bg-white rounded-2xl shadow-sm border border-orange-100 p-6 hover:shadow-md transition">
-      <p class="text-xs font-bold text-orange-600 bg-orange-50 inline-block px-2 py-1 rounded">育休のお金</p>
-      <h3 class="font-bold text-lg mt-3 leading-snug">育児休業給付金はいくらもらえる？｜67％と50％、出生後休業支援給付金で手取り10割相当</h3>
-      <p class="text-sm text-stone-600 mt-2 leading-relaxed">給付率の仕組みと計算例、夫婦で育休を取ると13％上乗せされる新制度まで、まとめて解説します。</p>
-    </a>
-
-<a href="iryouhi.html" class="block bg-white rounded-2xl shadow-sm border border-orange-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-orange-600 bg-orange-50 inline-block px-2 py-1 rounded">医療費のお金</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">子どもの医療費控除と乳幼児医療費助成のしくみ｜窓口負担と確定申告の2つの制度</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">窓口負担を軽くする自治体の助成と、年間10万円を超えたら確定申告で税金が戻る医療費控除。家族分を合算できる医療費控除の基本まで解説します。</p>
-</a>
-
-<a href="shussan-teate.html" class="block bg-white rounded-2xl shadow-sm border border-orange-100 p-6 hover:shadow-md transition">
-<p class="text-xs font-bold text-orange-600 bg-orange-50 inline-block px-2 py-1 rounded">出産のお金</p>
-<h3 class="font-bold text-lg mt-3 leading-snug">出産手当金はいくらもらえる？｜計算の目安と申請の流れ、支給までの期間</h3>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">産休中の給与の代わりになる健康保険の給付金。標準報酬日額の3分の2という計算方法、対象期間と計算例、申請から支給までの流れを解説します。</p>
-</a>
-
+<main class="wrap">
+<section class="lead">
+<p class="lead-kicker">最新記事 ─ 育休のお金</p>
+<div class="lead-grid">
+<div>
+<h2><a href="ikuji-kyufu.html">育児休業給付金の受給条件と申請の流れ</a></h2>
+<p class="excerpt">もらえる条件は雇用保険と休業前の働き方が柱。勤務先を通じた申請の手順と、働く場合の注意点まで整理しました。</p>
+<p class="meta"><span>2026年11月29日公開</span><span>子育てマネー編集部</span></p>
+<a href="ikuji-kyufu.html" class="btn">記事を読む →</a>
 </div>
-
-<section class="mt-12 bg-white rounded-2xl border border-orange-100 p-6">
-<h2 class="font-bold text-lg">このサイトについて</h2>
-<p class="text-sm text-stone-600 mt-2 leading-relaxed">「子育てマネー編集部」が運営する、子育て世帯向けのお金と手続きの情報サイトです。制度の金額や条件は国の公式情報をもとに記載していますが、自治体によって異なるものもあります。最終的な確認は、お住まいの自治体や加入先の健康保険組合の案内でお願いします。</p>
+<figure class="photo">
+<img src="https://images.pexels.com/photos/6392880/pexels-photo-6392880.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="育児休業給付金の受給条件と申請の流れのイメージ">
+<figcaption>Photo: William Fortunato / Pexels</figcaption>
+</figure>
+</div>
 </section>
-<section class="mt-12 bg-white rounded-2xl border border-stone-200 p-6">
-<h2 class="font-bold text-base">おすすめのサービス（PR）</h2>
+<div class="theme-box">
+<div class="month"><p class="m">12月</p><p class="y">今月のテーマ</p></div>
+<div>
+<h2>年末の手続き総点検</h2>
+<p>年末調整と確定申告の準備、来年度の保育園申込など、年内に確認しておきたい手続きを年間カレンダーで整理しました。</p>
+</div>
+<a href="nenkan-schedule.html" class="btn">読む →</a>
+</div>
+<div class="section-head"><h2>数字で見る制度のポイント</h2></div>
+<div class="stats"><div class="stat"><p class="num">50<span class="unit">万円</span></p><p class="cap">出産育児一時金の額（1児につき）</p></div><div class="stat"><p class="num">15<span class="unit">日</span></p><p class="cap">出生・転入時の申請で使える「15日特例」</p></div><div class="stat"><p class="num">3<span class="unit">万円</span></p><p class="cap">第3子以降の児童手当（月額）</p></div></div>
+<p class="stats-note">※金額はこのサイトで解説している現行制度の内容です。制度は改正されることがあります。</p>
+<div class="section-head" id="categories"><h2>カテゴリから探す</h2><span class="sub">テーマ別に記事を探せます</span></div>
+<div class="cat-grid">
+<a href="ikuji-kyufu.html"><span class="cat-name">育休のお金</span><span class="cat-desc">育児休業給付金の受給条件と申請の流れ</span></a><a href="nenkan-schedule.html"><span class="cat-name">年間の手続き</span><span class="cat-desc">子育て世帯の年間手続きカレンダー｜月ごとにやること一覧</span></a><a href="shussan-ichijikin.html"><span class="cat-name">出産のお金</span><span class="cat-desc">出産育児一時金50万円のもらい方｜直接支払制度の使い方と申請手順</span></a><a href="jido-teate.html"><span class="cat-name">毎月のお金</span><span class="cat-desc">児童手当の申請方法｜所得制限撤廃・高校生まで拡大した2024年改正を解説</span></a><a href="junbi-list.html"><span class="cat-name">出産準備</span><span class="cat-desc">出産準備リスト｜最初にそろえるもの・後でいいもの</span></a><a href="ninpu-shien.html"><span class="cat-name">妊娠のお金</span><span class="cat-desc">妊婦支援給付金とは｜妊娠で5万円＋出産前に胎児の数×5万円</span></a>
+</div>
+<div class="memo" style="margin-top:3rem;">
+<p class="memo-label">編集部のメモ</p>
+<p>制度の金額や条件は、改正で変わることがあります。この記事は公開時点の公式情報をもとにしていますが、申請の前には必ず最新の案内でご確認ください。</p>
+<p class="sign">─ 子育てマネー編集部</p>
+</div>
+<div class="section-head" id="articles"><h2>記事一覧</h2><span class="sub">全11本</span></div>
+<div class="post-list">
+<a href="ikuji-kyufu.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/6392880/pexels-photo-6392880.jpeg?auto=compress&cs=tinysrgb&w=400" alt="育児休業給付金の受給条件と申請の流れのイメージ"></span>
+<span><span class="p-meta"><span>2026.11.29</span><span class="p-cat">育休のお金</span></span>
+<h3>育児休業給付金の受給条件と申請の流れ</h3>
+<p class="p-ex">もらえる条件は雇用保険と休業前の働き方が柱。勤務先を通じた申請の手順と、働く場合の注意点まで整理しました。</p></span>
+</a><a href="nenkan-schedule.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/16167676/pexels-photo-16167676.jpeg?auto=compress&cs=tinysrgb&w=400" alt="子育て世帯の年間手続きカレンダー｜月ごとにやること一覧のイメージ"></span>
+<span><span class="p-meta"><span>2026.11.27</span><span class="p-cat">年間の手続き</span></span>
+<h3>子育て世帯の年間手続きカレンダー｜月ごとにやること一覧</h3>
+<p class="p-ex">児童手当の支給月から保育園申込、年末調整・確定申告の準備まで。1年分の手続きを月ごとに整理しました。</p></span>
+</a><a href="shussan-ichijikin.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/5969908/pexels-photo-5969908.jpeg?auto=compress&cs=tinysrgb&w=400" alt="出産育児一時金50万円のもらい方｜直接支払制度の使い方と申請手順のイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">出産のお金</span></span>
+<h3>出産育児一時金50万円のもらい方｜直接支払制度の使い方と申請手順</h3>
+<p class="p-ex">出産費用をまかなう50万円の給付金。ほとんどの場合は病院での手続きだけで済みます。差額が出たときの請求方法まで解説します。</p></span>
+</a><a href="jido-teate.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/15170135/pexels-photo-15170135.jpeg?auto=compress&cs=tinysrgb&w=400" alt="児童手当の申請方法｜所得制限撤廃・高校生まで拡大した2024年改正を解説のイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">毎月のお金</span></span>
+<h3>児童手当の申請方法｜所得制限撤廃・高校生まで拡大した2024年改正を解説</h3>
+<p class="p-ex">生まれたら15日以内に申請するのが鉄則。金額、支給月、第3子以降の数え方まで、現行制度をまとめました。</p></span>
+</a><a href="jidou-shikyuubi.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/17840121/pexels-photo-17840121.jpeg?auto=compress&cs=tinysrgb&w=400" alt="児童手当の支給日はいつ？｜支給月と振込の仕組み、初回支給のタイミングのイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">毎月のお金</span></span>
+<h3>児童手当の支給日はいつ？｜支給月と振込の仕組み、初回支給のタイミング</h3>
+<p class="p-ex">偶数月に2か月分がまとめて振り込まれる児童手当。具体的な支給日が自治体ごとに違う理由や、初回支給が次の支給月になる仕組みを解説します。</p></span>
+</a><a href="kouza-henkou.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/16852493/pexels-photo-16852493.jpeg?auto=compress&cs=tinysrgb&w=400" alt="児童手当の口座変更と引っ越し時の手続き｜振込先の変え方と転入先での再申請のイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">毎月のお金</span></span>
+<h3>児童手当の口座変更と引っ越し時の手続き｜振込先の変え方と転入先での再申請</h3>
+<p class="p-ex">振込口座を変える変更届の出し方、名義のルール、市外へ引っ越したときに転入先で必要になる再申請と15日特例を解説します。</p></span>
+</a><a href="junbi-list.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/12862007/pexels-photo-12862007.jpeg?auto=compress&cs=tinysrgb&w=400" alt="出産準備リスト｜最初にそろえるもの・後でいいもののイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">出産準備</span></span>
+<h3>出産準備リスト｜最初にそろえるもの・後でいいもの</h3>
+<p class="p-ex">ベビーカーや抱っこ紐など、出産前に買うものと産後でいいものを仕分けしました。総額の目安も紹介します。</p></span>
+</a><a href="ninpu-shien.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/7155097/pexels-photo-7155097.jpeg?auto=compress&cs=tinysrgb&w=400" alt="妊婦支援給付金とは｜妊娠で5万円＋出産前に胎児の数×5万円のイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">妊娠のお金</span></span>
+<h3>妊婦支援給付金とは｜妊娠で5万円＋出産前に胎児の数×5万円</h3>
+<p class="p-ex">2025年4月に始まった新しい給付金。1回目は妊娠届出時に5万円、2回目は胎児の数×5万円です。申請先と期限を解説します。</p></span>
+</a><a href="ikukyu.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/6392880/pexels-photo-6392880.jpeg?auto=compress&cs=tinysrgb&w=400" alt="育児休業給付金はいくらもらえる？｜67％と50％、出生後休業支援給付金で手取り10割相当のイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">育休のお金</span></span>
+<h3>育児休業給付金はいくらもらえる？｜67％と50％、出生後休業支援給付金で手取り10割相当</h3>
+<p class="p-ex">給付率の仕組みと計算例、夫婦で育休を取ると13％上乗せされる新制度まで、まとめて解説します。</p></span>
+</a><a href="iryouhi.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/12862007/pexels-photo-12862007.jpeg?auto=compress&cs=tinysrgb&w=400" alt="子どもの医療費控除と乳幼児医療費助成のしくみ｜窓口負担と確定申告の2つの制度のイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">医療費のお金</span></span>
+<h3>子どもの医療費控除と乳幼児医療費助成のしくみ｜窓口負担と確定申告の2つの制度</h3>
+<p class="p-ex">窓口負担を軽くする自治体の助成と、年間10万円を超えたら確定申告で税金が戻る医療費控除。家族分を合算できる医療費控除の基本まで解説します。</p></span>
+</a><a href="shussan-teate.html" class="post-row">
+<span class="thumb"><img src="https://images.pexels.com/photos/7155097/pexels-photo-7155097.jpeg?auto=compress&cs=tinysrgb&w=400" alt="出産手当金はいくらもらえる？｜計算の目安と申請の流れ、支給までの期間のイメージ"></span>
+<span><span class="p-meta"><span>2026.11.26</span><span class="p-cat">出産のお金</span></span>
+<h3>出産手当金はいくらもらえる？｜計算の目安と申請の流れ、支給までの期間</h3>
+<p class="p-ex">産休中の給与の代わりになる健康保険の給付金。標準報酬日額の3分の2という計算方法、対象期間と計算例、申請から支給までの流れを解説します。</p></span>
+</a>
+</div>
+<section class="panel">
+<h2>このサイトについて</h2>
+<p>「子育てマネー編集部」が運営する、子育て世帯向けのお金と手続きの情報サイトです。制度の金額や条件は国の公式情報をもとに記載していますが、自治体によって異なるものもあります。最終的な確認は、お住まいの自治体や加入先の健康保険組合の案内でお願いします。</p>
+</section>
+<section class="panel">
+<h2>おすすめのサービス（PR）</h2>
 <p style="text-align:center;margin:16px 0 4px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+BVH9WA+5DZ2+5YJRM" rel="nofollow">木のおままごと ウッディプッディ</a>
-<img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGUDO+BVH9WA+5DZ2+5YJRM" alt=""></p>
-<div style="text-align:center;margin:8px 0 16px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+BVH9WA+5DZ2+5YZ75" rel="nofollow">
-<img border="0" width="300" height="250" alt="" src="https://www24.a8.net/svt/bgt?aid=261126348718&wid=002&eno=01&mid=s00000025139001003000&mc=1"></a>
-<img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGUDO+BVH9WA+5DZ2+5YZ75" alt=""></div>
-<p style="text-align:center;margin:16px 0 4px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+BW2PI2+3SJA+TS3OI" rel="nofollow">日本製のオリジナルリュック！１歳の誕生日に！【ベルビーアンファン】</a>
-<img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGUDO+BW2PI2+3SJA+TS3OI" alt=""></p>
-<div style="text-align:center;margin:8px 0 16px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+BW2PI2+3SJA+TVQUP" rel="nofollow">
-<img border="0" width="300" height="250" alt="" src="https://www21.a8.net/svt/bgt?aid=261126348719&wid=002&eno=01&mid=s00000017695005019000&mc=1"></a>
-<img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGUDO+BW2PI2+3SJA+TVQUP" alt=""></div>
-<p style="text-align:center;margin:16px 0 4px;"><a href="//af.moshimo.com/af/c/click?a_id=5928792&p_id=7356&pc_id=21162&pl_id=92571" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>おかねと暮らしの相談窓口のFP無料相談をチェックする</a><img src="//i.moshimo.com/af/i/impression?a_id=5928792&p_id=7356&pc_id=21162&pl_id=92571" width="1" height="1" style="border:none;" loading="lazy"></p>
+<img alt="" border="0" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGUDO+BVH9WA+5DZ2+5YJRM" width="1"/></p><div style="text-align:center;margin:8px 0 16px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+BVH9WA+5DZ2+5YZ75" rel="nofollow">
+<img alt="" border="0" height="250" src="https://www24.a8.net/svt/bgt?aid=261126348718&wid=002&eno=01&mid=s00000025139001003000&mc=1" width="300"/></a>
+<img alt="" border="0" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGUDO+BVH9WA+5DZ2+5YZ75" width="1"/></div><p style="text-align:center;margin:16px 0 4px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+BW2PI2+3SJA+TS3OI" rel="nofollow">日本製のオリジナルリュック！１歳の誕生日に！【ベルビーアンファン】</a>
+<img alt="" border="0" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGUDO+BW2PI2+3SJA+TS3OI" width="1"/></p><div style="text-align:center;margin:8px 0 16px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+BW2PI2+3SJA+TVQUP" rel="nofollow">
+<img alt="" border="0" height="250" src="https://www21.a8.net/svt/bgt?aid=261126348719&wid=002&eno=01&mid=s00000017695005019000&mc=1" width="300"/></a>
+<img alt="" border="0" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGUDO+BW2PI2+3SJA+TVQUP" width="1"/></div><p style="text-align:center;margin:16px 0 4px;"><a attributionsrc="" href="//af.moshimo.com/af/c/click?a_id=5928792&p_id=7356&pc_id=21162&pl_id=92571" referrerpolicy="no-referrer-when-downgrade" rel="nofollow">おかねと暮らしの相談窓口のFP無料相談をチェックする</a><img height="1" loading="lazy" src="//i.moshimo.com/af/i/impression?a_id=5928792&p_id=7356&pc_id=21162&pl_id=92571" style="border:none;" width="1"/></p>
 </section>
-<section class="mt-12 bg-white rounded-2xl border border-orange-100 p-6">
-<h2 class="font-bold text-base">omni-laboの関連サイト</h2>
-<p class="text-xs text-stone-500 mt-3 leading-loose"><a href="https://omni-labo.github.io/inu-navi/" class="underline">わんこと暮らしナビ</a> ｜ <a href="https://omni-labo.github.io/kakei-navi/" class="underline">家計見直しナビ</a> ｜ <a href="https://omni-labo.github.io/ryoko-navi/" class="underline">子連れ家族旅行ナビ</a> ｜ <a href="https://omni-labo.github.io/jitan-navi/" class="underline">時短家電ナビ</a> ｜ <a href="https://omni-labo.github.io/kyoiku-navi/" class="underline">子どもの習い事ナビ</a> ｜ <a href="https://omni-labo.github.io/camp-navi/" class="underline">家族キャンプ入門ナビ</a> ｜ <a href="https://omni-labo.github.io/work-navi/" class="underline">在宅ワーク環境ナビ</a> ｜ <a href="https://omni-labo.github.io/takushoku-navi/" class="underline">宅食・健康ごはんナビ</a> ｜ <a href="https://omni-labo.github.io/car-navi/" class="underline">カー用品ナビ</a> ｜ <a href="https://omni-labo.github.io/baby-navi/" class="underline">ベビー用品ナビ</a> ｜ <a href="https://omni-labo.github.io/hikkoshi-navi/" class="underline">引越し・新生活ナビ</a> ｜ <a href="https://omni-labo.github.io/biyou-navi/" class="underline">スキンケア入門ナビ</a> ｜ <a href="https://omni-labo.github.io/fitness-navi/" class="underline">おうちフィットネスナビ</a> ｜ <a href="https://omni-labo.github.io/engei-navi/" class="underline">ガーデニング入門ナビ</a> ｜ <a href="https://omni-labo.github.io/diy-navi/" class="underline">DIY入門ナビ</a> ｜ <a href="https://omni-labo.github.io/tsuri-navi/" class="underline">釣り入門ナビ</a> ｜ <a href="https://omni-labo.github.io/tozan-navi/" class="underline">登山・ハイキング入門ナビ</a> ｜ <a href="https://omni-labo.github.io/bosai-navi/" class="underline">防災グッズナビ</a> ｜ <a href="https://omni-labo.github.io/gift-navi/" class="underline">ギフト選びナビ</a></p>
-<p class="text-xs text-stone-500 mt-3 leading-loose">ブログ・noteでも発信しています：<a href="https://inu-kyodai.hatenablog.com/" class="underline">犬ときょうだいの日常（はてなブログ）</a> ｜ <a href="https://note.com/omnilabo" class="underline">子育てマネー編集部（note）</a></p>
-
+<section class="panel">
+<h2>omni-laboの関連サイト</h2>
+<div class="sisters"><p><a href="https://omni-labo.github.io/inu-navi/">わんこと暮らしナビ</a> ｜ <a href="https://omni-labo.github.io/kakei-navi/">家計見直しナビ</a> ｜ <a href="https://omni-labo.github.io/ryoko-navi/">子連れ家族旅行ナビ</a> ｜ <a href="https://omni-labo.github.io/jitan-navi/">時短家電ナビ</a> ｜ <a href="https://omni-labo.github.io/kyoiku-navi/">子どもの習い事ナビ</a> ｜ <a href="https://omni-labo.github.io/camp-navi/">家族キャンプ入門ナビ</a> ｜ <a href="https://omni-labo.github.io/work-navi/">在宅ワーク環境ナビ</a> ｜ <a href="https://omni-labo.github.io/takushoku-navi/">宅食・健康ごはんナビ</a> ｜ <a href="https://omni-labo.github.io/car-navi/">カー用品ナビ</a> ｜ <a href="https://omni-labo.github.io/baby-navi/">ベビー用品ナビ</a> ｜ <a href="https://omni-labo.github.io/hikkoshi-navi/">引越し・新生活ナビ</a> ｜ <a href="https://omni-labo.github.io/biyou-navi/">スキンケア入門ナビ</a> ｜ <a href="https://omni-labo.github.io/fitness-navi/">おうちフィットネスナビ</a> ｜ <a href="https://omni-labo.github.io/engei-navi/">ガーデニング入門ナビ</a> ｜ <a href="https://omni-labo.github.io/diy-navi/">DIY入門ナビ</a> ｜ <a href="https://omni-labo.github.io/tsuri-navi/">釣り入門ナビ</a> ｜ <a href="https://omni-labo.github.io/tozan-navi/">登山・ハイキング入門ナビ</a> ｜ <a href="https://omni-labo.github.io/bosai-navi/">防災グッズナビ</a> ｜ <a href="https://omni-labo.github.io/gift-navi/">ギフト選びナビ</a></p><p>ブログ・noteでも発信しています：<a href="https://inu-kyodai.hatenablog.com/">犬ときょうだいの日常（はてなブログ）</a> ｜ <a href="https://note.com/omnilabo">子育てマネー編集部（note）</a></p></div>
 </section>
 </main>
-
-<footer class="bg-white border-t border-orange-100">
-<div class="max-w-4xl mx-auto px-4 py-6 text-center text-xs text-stone-500 space-y-2">
-<p>本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。</p>
-    <p>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
-<p><a href="privacy.html" class="underline">プライバシーポリシー・運営者情報</a></p>
-<p>© 子育てマネー編集部</p>
+<footer class="site-foot">
+<div class="foot-in">
+<p class="foot-logo">子育てのお金と手続き<span class="accent">ナビ</span></p>
+<nav class="foot-nav">
+<a href="index.html">トップ</a>
+<a href="index.html#articles">記事一覧</a>
+<a href="privacy.html">プライバシーポリシー・運営者情報</a>
+</nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。<br>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note" style="margin-top:.6rem;">© 子育てマネー編集部</p>
 </div>
 </footer>
-
+<script>
+(function(){
+  var bar=document.getElementById('progress');
+  function onScroll(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  document.querySelectorAll('ul.check li').forEach(function(li){
+    var box=li.querySelector('input[type="checkbox"]');
+    if(!box)return;
+    box.addEventListener('change',function(){li.classList.toggle('done',box.checked);});
+    li.addEventListener('click',function(e){if(e.target!==box && e.target.tagName!=='A'){box.checked=!box.checked;li.classList.toggle('done',box.checked);}});
+  });
+})();
+</script>
 </body>
 </html>
