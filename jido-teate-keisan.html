@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>児童手当の総額計算ツール｜子どもの人数・年齢から受給総額の目安が分かる｜子育てのお金と手続きナビ</title>
+<meta name="description" content="子どもの人数と年齢を入れるだけで、児童手当の今の月額と18歳年度末までの受給総額の目安を計算できる無料ツール。こども家庭庁の現行制度に基づきます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- tech-seo:2026-12-05 -->
+<link rel="canonical" href="https://omni-labo.github.io/kosodate-navi/jido-teate-keisan.html">
+<meta property="og:title" content="児童手当の総額計算ツール｜子どもの人数・年齢から受給総額の目安が分かる｜子育てのお金と手続きナビ">
+<meta property="og:description" content="子どもの人数と年齢を入れるだけで、児童手当の今の月額と18歳年度末までの受給総額の目安を計算できる無料ツール。こども家庭庁の現行制度に基づきます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://omni-labo.github.io/kosodate-navi/jido-teate-keisan.html">
+<meta property="og:site_name" content="子育てのお金と手続きナビ">
+<meta property="og:image" content="https://images.pexels.com/photos/15170135/pexels-photo-15170135.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="児童手当の総額計算ツール｜子どもの人数・年齢から受給総額の目安が分かる｜子育てのお金と手続きナビ">
+<meta name="twitter:description" content="子どもの人数と年齢を入れるだけで、児童手当の今の月額と18歳年度末までの受給総額の目安を計算できる無料ツール。こども家庭庁の現行制度に基づきます。">
+<meta name="twitter:image" content="https://images.pexels.com/photos/15170135/pexels-photo-15170135.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+
+
+</head>
+<style>
+.tool-box{border:2px solid #26241f;border-radius:12px;padding:20px 18px;margin:24px 0;background:#fffdf6}
+.tool-box label{display:block;font-weight:700;margin:14px 0 4px}
+.tool-box input,.tool-box select{width:100%;max-width:320px;padding:10px;font-size:16px;border:1px solid #999;border-radius:8px;box-sizing:border-box}
+.tool-box .row{display:flex;gap:12px;flex-wrap:wrap}.tool-box .row>div{flex:1;min-width:140px}
+.tool-result{margin-top:18px;padding:16px;background:#f3efe4;border-radius:10px;font-size:17px;line-height:1.9}
+.tool-result strong{font-size:22px}
+.tool-note{font-size:13px;color:#555;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="site-head">
+<div class="site-head-in">
+<a href="index.html" class="logo">子育てのお金と手続き<span class="accent">ナビ</span><small>KOSODATE MONEY NAVI</small></a>
+<nav class="site-nav">
+<a href="index.html#articles">記事一覧</a>
+<a href="index.html#numbers">数字で見る制度</a>
+<a href="privacy.html">運営者情報</a>
+</nav>
+</div>
+</header>
+<main class="wrap-narrow">
+<nav class="crumbs"><a href="index.html">トップ</a><span class="sep">›</span><span>無料計算ツール</span><span class="sep">›</span><span>児童手当の総額計算ツール</span></nav>
+<span class="kicker">無料計算ツール</span>
+<h1 class="article-title">児童手当の総額計算ツール</h1>
+<p class="lede">子どもの人数と年齢を入れるだけで、児童手当の今の月額と18歳年度末までの受給総額の目安を計算できる無料ツール。こども家庭庁の現行制度に基づきます。</p>
+<div class="byline"><span class="who">子育てマネー編集部</span><span>公開：2026年12月17日</span><span>無料ツール</span></div>
+<div class="prose">
+
+<section id="s1"><h2><span class="no">01</span>児童手当は総額いくらになる？</h2>
+<p>児童手当は、0〜3歳未満が月15,000円、3歳〜高校生年代（18歳年度末まで）が月10,000円、第3子以降は年齢にかかわらず月30,000円です（2024年10月改正で所得制限は撤廃）。下の欄に子どもの年齢を上の子から順に入れると、今の月額と、18歳年度末までに受け取る総額の目安を計算します。入力内容は送信・保存されません。</p>
+<div class="tool-box">
+<div class="row">
+<div><label for="a1">第1子の年齢（歳）</label><input id="a1" type="number" min="0" max="22" value="5"></div>
+<div><label for="a2">第2子の年齢（歳・いなければ空欄）</label><input id="a2" type="number" min="0" max="22" value="2"></div>
+<div><label for="a3">第3子の年齢（歳・いなければ空欄）</label><input id="a3" type="number" min="0" max="22" placeholder="例：0"></div>
+<div><label for="a4">第4子の年齢（歳・いなければ空欄）</label><input id="a4" type="number" min="0" max="22"></div>
+</div>
+<div class="tool-result" id="r1"></div>
+<p class="tool-note">※計算方法：残り期間は「18歳−現在の年齢」年として月換算した目安です。誕生月や年度末の扱いで実際の支給月数とは前後します。第3子以降の数え方は、22歳年度末までの上の子を含めて数えるのが原則で、上の子が22歳年度末を過ぎると数え方が変わる場合がありますが、本ツールでは現在の数え方のまま計算しています。出生直後から18歳年度末まで受け取った場合の総額目安は、第1子・第2子で約234万円（15,000円×36か月＋10,000円×180か月）、第3子以降で約648万円（30,000円×216か月）です。</p>
+</div>
+</section>
+<section id="s2"><h2><span class="no">02</span>出典と注意点</h2>
+<p>支給額・対象年齢は、こども家庭庁「児童手当制度のご案内」に基づく現行制度（2024年10月改正後）です。制度は今後変更される可能性があります。申請方法や正確な支給額は、こども家庭庁の案内とお住まいの市区町村でご確認ください。申請の流れは<a href="jido-teate.html">児童手当の申請方法</a>の記事でも解説しています。</p>
+</section>
+<script>
+function yen(n){return n.toLocaleString('ja-JP')+'円';}
+function calc1(){
+  var ages=['a1','a2','a3','a4'].map(function(id){var v=document.getElementById(id).value;return v===''?null:Math.max(0,Math.min(22,Number(v)||0));});
+  var rank=0,monthly=0,total=0,lines=[];
+  ages.forEach(function(age,i){
+    if(age===null)return;
+    if(age<=22)rank++;
+    if(age>18){lines.push('第'+(i+1)+'子（'+age+'歳）：支給対象外（第3子カウントには含まれます）');return;}
+    var third=rank>=3;
+    var cur=third?30000:(age<3?15000:10000);
+    var monthsUnder3=third?0:Math.max(0,(3-age))*12;
+    var monthsTotal=Math.max(0,(18-age))*12;
+    var rest=third?30000*monthsTotal:15000*monthsUnder3+10000*(monthsTotal-monthsUnder3);
+    monthly+=cur;total+=rest;
+    lines.push('第'+(i+1)+'子（'+age+'歳'+(third?'・第3子以降':'')+'）：月額 '+yen(cur)+'／残りの受給総額目安 '+yen(rest));
+  });
+  document.getElementById('r1').innerHTML=(lines.length?lines.join('<br>')+'<br>世帯の月額合計：<strong>'+yen(monthly)+'</strong><br>残りの受給総額目安：<strong>'+yen(total)+'</strong>':'年齢を入力してください。');
+}
+['a1','a2','a3','a4'].forEach(function(id){document.getElementById(id).addEventListener('input',calc1);});
+calc1();
+</script>
+
+</div>
+<section><h2>おすすめのサービス（PR）</h2>
+<p style="text-align:center;margin:16px 0 4px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+BVH9WA+5DZ2+5YJRM" rel="nofollow">木のおままごと ウッディプッディ</a>
+<img alt="" border="0" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGUDO+BVH9WA+5DZ2+5YJRM" width="1"/></p><div style="text-align:center;margin:8px 0 16px;"><a href="https://px.a8.net/svt/ejp?a8mat=4BGUDO+BVH9WA+5DZ2+5YZ75" rel="nofollow">
+</section>
+</main>
+
+<footer class="site-foot">
+<div class="foot-in">
+<p class="foot-logo">子育てのお金と手続き<span class="accent">ナビ</span></p>
+<nav class="foot-nav">
+<a href="index.html">トップ</a>
+<a href="index.html#articles">記事一覧</a>
+<a href="privacy.html">プライバシーポリシー・運営者情報</a>
+<a href="policy.html">選定基準・編集ポリシー</a>
+</nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。<br>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note" style="margin-top:.6rem;">© 子育てマネー編集部</p>
+</div>
+</footer>
+<script>
+(function(){
+  var bar=document.getElementById('progress');
+  function onScroll(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  document.querySelectorAll('ul.check li').forEach(function(li){
+    var box=li.querySelector('input[type="checkbox"]');
+    if(!box)return;
+    box.addEventListener('change',function(){li.classList.toggle('done',box.checked);});
+    li.addEventListener('click',function(e){if(e.target!==box && e.target.tagName!=='A'){box.checked=!box.checked;li.classList.toggle('done',box.checked);}});
+  });
+})();
+</script>
+</body>
+</html>
