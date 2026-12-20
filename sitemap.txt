@@ -22,3 +22,4 @@ https://omni-labo.github.io/kosodate-navi/netsu-taio.html
 https://omni-labo.github.io/kosodate-navi/mushiba-yobou.html
 https://omni-labo.github.io/kosodate-navi/policy.html
 https://omni-labo.github.io/kosodate-navi/jido-teate-keisan.html
+https://omni-labo.github.io/kosodate-navi/nyuen-junbi.html
