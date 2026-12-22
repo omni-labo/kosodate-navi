@@ -24,3 +24,5 @@ https://omni-labo.github.io/kosodate-navi/policy.html
 https://omni-labo.github.io/kosodate-navi/jido-teate-keisan.html
 https://omni-labo.github.io/kosodate-navi/nyuen-junbi.html
 https://omni-labo.github.io/kosodate-navi/hoikuryo.html
+https://omni-labo.github.io/kosodate-navi/shugaku-enjo.html
+https://omni-labo.github.io/kosodate-navi/daredemo-tsuen.html
