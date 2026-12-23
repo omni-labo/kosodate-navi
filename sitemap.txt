@@ -26,3 +26,8 @@ https://omni-labo.github.io/kosodate-navi/nyuen-junbi.html
 https://omni-labo.github.io/kosodate-navi/hoikuryo.html
 https://omni-labo.github.io/kosodate-navi/shugaku-enjo.html
 https://omni-labo.github.io/kosodate-navi/daredemo-tsuen.html
+https://omni-labo.github.io/kosodate-navi/nyugaku-junbi-hiyo.html
+https://omni-labo.github.io/kosodate-navi/randoseru-itsu-kau.html
+https://omni-labo.github.io/kosodate-navi/hoikuen-niji-ochita.html
+https://omni-labo.github.io/kosodate-navi/jido-teate-genkyo.html
+https://omni-labo.github.io/kosodate-navi/ikukyu-fukki.html
