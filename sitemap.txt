@@ -18,6 +18,7 @@ https://omni-labo.github.io/kosodate-navi/hoikuen.html
 https://omni-labo.github.io/kosodate-navi/yobou-sesshu.html
 https://omni-labo.github.io/kosodate-navi/youji-musyouka.html
 https://omni-labo.github.io/kosodate-navi/rinyushoku.html
+https://omni-labo.github.io/kosodate-navi/milk-water-server.html
 https://omni-labo.github.io/kosodate-navi/netsu-taio.html
 https://omni-labo.github.io/kosodate-navi/mushiba-yobou.html
 https://omni-labo.github.io/kosodate-navi/policy.html
